@@ -1,0 +1,120 @@
+{
+ "summary": {
+  "repo": "JinnZ2/HAAS",
+  "base_commit": "7b4c0aca1a8e689952753014c8ecbf1ed3904fe1",
+  "date": "2026-12-01",
+  "scanner": "numcheck.py (copy in JinnZ2/Living-Intelligence-Database audit/number-provenance-2026-12-01)",
+  "status": "PROPOSED",
+  "counts": {
+   "UNSOURCED": 4
+  },
+  "kind_hint_counts": {
+   "CLAIM_VALUE": 4
+  },
+  "computed_output_excluded": {
+   "values": 0,
+   "files": 0
+  },
+  "values_edited": 0,
+  "efficiency_scope_missing": 0,
+  "slots_added_2026_12_01": [
+   "boundary",
+   "environment_window"
+  ]
+ },
+ "rows": [
+  {
+   "id": "NP-001",
+   "file": "inquiry.json",
+   "json_path": "runs[0].metrics.mean_confidence",
+   "value": 0.7550000000000003,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-002",
+   "file": "inquiry.json",
+   "json_path": "runs[1].metrics.mean_confidence",
+   "value": 0.5274999999999997,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-003",
+   "file": "inquiry.json",
+   "json_path": "runs[2].metrics.mean_confidence",
+   "value": 0.5675000000000001,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-004",
+   "file": "inquiry.json",
+   "json_path": "runs[3].metrics.mean_confidence",
+   "value": 0.7550000000000003,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  }
+ ],
+ "computed_output_files": {}
+}
